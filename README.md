@@ -4,19 +4,19 @@ A Verilog HDL implementation of the DSP48A1 slice used in Xilinx Spartan-6 FPGAs
 
 ## Project Files
 
-`top.v` — Top-level DSP48A1 implementation.
+`top.v` : Top-level DSP48A1 implementation.
 
-`mux4in1.v` — 4-to-1 multiplexer used in the datapath.
+`mux4in1.v` : 4-to-1 multiplexer used in the datapath.
 
-`pipeline_reg.v` — Pipeline register used for the datapath stages.
+`pipeline_reg.v` : Pipeline register used for the datapath stages.
 
-`active_high_dff.v` — Active-high D flip-flop used by the design.
+`active_high_dff.v` : Active-high D flip-flop used by the design.
 
-`testbench.v` — Testbench used to verify the implementation.
+`testbench.v` : Testbench used to verify the implementation.
 
-`run.do` — QuestaSim simulation script.
+`run.do` : QuestaSim simulation script.
 
-`Karim_Yasser_Project1.pdf` — Simulation waveforms and verification results.
+`Karim_Yasser_Project1.pdf` : Simulation waveforms and verification results.
 
 ## Verification
 
@@ -35,3 +35,4 @@ https://docs.amd.com/v/u/en-US/ug389
 Verilog HDL
 QuestaSim
 Xilinx Spartan-6 DSP48A1
+
